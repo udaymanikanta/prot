@@ -9,8 +9,8 @@ const educationData = [
     institution: "Lovely Professional University",
     location: "Punjab, India",
     degree: "Bachelor of Technology in Computer Science and Engineering",
-    period: "Aug 2022 - Present",
-    details: "CGPA: 6.85",
+    period: "Aug 2022 - May 2026",
+    details: "CGPA: 7.04",
   },
   {
     institution: "Resonance Eduventures Limited",
