@@ -65,7 +65,7 @@ export default function Hero() {
                 asChild
               >
                 <a
-                  href="https://drive.google.com/file/d/1MubHdqchFWTez16ayDJkoEQZDdXykwDN/view?usp=drive_link"
+                  href="https://drive.google.com/file/d/1TQuVZLT1e1ZXcx7v4Vt-JvIZ28rtgD-9/view?usp=drivesdk"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
